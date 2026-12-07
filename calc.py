@@ -4,3 +4,5 @@ b = 10
 addition = a + b
 subtraction = a - b
 
+multiply = a x b
+divide = a / b
